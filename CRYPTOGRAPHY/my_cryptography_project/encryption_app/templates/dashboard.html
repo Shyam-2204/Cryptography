@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+</head>
+<body>
+    <h1>Welcome, {{ request.session.username }}</h1>
+    <a href="{% url 'encrypt' %}">Encrypt a File</a>
+    <a href="{% url 'decrypt' %}">Decrypt a File</a>
+</body>
+</html>
